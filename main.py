@@ -1,13 +1,9 @@
-import os
-
 from dotenv import load_dotenv
-
 load_dotenv()
 
-
 def main():
-    print("Hello from langchain-course!")
-    print(os.environ.get("OPENAI_API_KEY"))
+    print("This is the import langchain project that we will be expanding on.")
+   
 
 
 if __name__ == "__main__":
